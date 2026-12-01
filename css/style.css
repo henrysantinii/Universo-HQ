@@ -1,0 +1,2214 @@
+
+/*configuração geral */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.catalogo {
+    background-color: #f5f3ed;
+}
+
+
+.inicial {
+    background-color: #f5f3ed;
+
+    background-image: radial-gradient(
+        #9bbbd1 1.5px,
+        transparent 2px
+    );
+
+    background-size: 34px 25px;
+}
+
+/*cabecalho*/
+header {
+    background-color: black;
+    width: 100%;
+    height: 320px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+header div img {
+    width: 330px;
+}
+
+.icones {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.icones img {
+    width: 32px;
+}
+
+/*menu*/
+
+.menu {
+    background-color: #ffbd00;
+    width: 100%;
+    min-height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+
+.menu a {
+
+    color: black;
+    text-decoration: none;
+    font-size: 21px;
+    font-family: 'Bebas Neue';
+    font-weight: bold;
+}
+
+
+/*banner */
+.banner2{
+    background-image: url("../img/banner2.webp");
+    background-size: cover;
+    background-position: center;
+
+    width: 100%;
+    height: 367px;
+    margin-top: 40px;
+
+    
+    object-fit: contain                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ;
+
+}
+
+
+.banner {
+    background-image: url("../img/banner.jpg");
+    background-size: cover;
+    background-position: center;
+
+    width: 100%;
+    height: 250px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.banner h1,
+.banner h2,
+.banner h3 {
+    position: absolute;
+    text-transform: uppercase;
+    font-weight: 400;
+    background-color: #ffffff;
+    font-family: 'Bowlby One SC', cursive;
+
+    padding: 3px 10px;
+    margin: 0;
+    line-height: 1.1;
+    letter-spacing: -1px;
+
+    text-shadow: 2px 2px 0px #999999;
+    z-index: 2;
+}
+
+.banner h1 {
+    font-size: 45px;
+}
+
+.banner h2 {
+    font-size: 35px;
+}
+
+.banner h3 {
+    font-size: 32px;
+}
+
+.banner h2:nth-child(1) {
+    color: #E10606;
+    top: 20px;
+    left: 20%;
+    transform: rotate(-8deg);
+}
+
+.banner h1:nth-child(2) {
+    color: #111111;
+    top: 65px;
+    left: 18%;
+    transform: rotate(-8deg);
+}
+
+.banner h3:nth-child(3) {
+    color: #111111;
+    top: 35px;
+    right: 20%;
+    transform: rotate(1deg);
+}
+
+.banner h2:nth-child(4) {
+    color: #111111;
+    top: 95px;
+    right: 18%;
+    transform: rotate(2deg);
+}
+
+.banner h1:nth-child(5) {
+    color: #111111;
+    top: 145px;
+    right: 15%;
+    transform: rotate(1deg);
+}
+
+
+/*pesquisa*/
+
+.pesquisa {
+    background-color: #d9d9d9;
+    width: 100%;
+    padding: 40px 5%;
+
+    display: flex;
+    justify-content: center;
+}
+
+.barra-pesquisa {
+    background-color: white;
+    width: 75%;
+    max-width: 750px;
+    height: 50px;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 20px;
+    gap: 15px;
+}
+
+.barra-pesquisa img {
+    width: 30px;
+}
+
+.barra-pesquisa input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 18px;
+}
+
+
+/*mais-vendidos */
+
+.mais-vendidos {
+    background-color: #d9d9d9;
+    width: 100%;
+    padding: 35px 5% 55px;
+}
+
+.mais-vendidos h2 {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 200;
+    margin-bottom: 45px;
+    font-family: 'Montserrat';
+}
+
+.produtos {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.linha-produtos {
+    width: 100%;
+    max-width: 1150px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 30px;
+}
+
+.produto {
+    width: 35%;
+    max-width: 270px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+}
+
+.produto img {
+    width: 100%;
+    max-width: 220px;
+    height: 250px;
+
+    object-fit: contain;
+    background-color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.produto p {
+    font-size: 15px;
+}
+
+.produto p:nth-of-type(4) {
+    font-size: 22px;
+    margin-top: 5px;
+}
+
+.seta {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 50%;
+
+    font-size: 23px;
+    width: 38px;
+    height: 38px;
+
+    cursor: pointer;
+}
+
+.adicionar {
+    background-color: #ed0712;
+    color: white;
+    border: none;
+    border-radius: 5px;
+
+    padding: 11px 20px;
+    font-size: 14px;
+
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+
+/*beneficios*/
+
+.beneficios {
+    width: 100%;
+    padding: 35px 5%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/*especial*/
+
+.especiais {
+    width: 100%;
+    padding: 35px 5%;
+    text-align: center;
+}
+
+.especiais h2 {
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 25px;
+    font-family: 'Montserrat';
+}
+
+.destaque {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+.hq-destaque img {
+    width: 280px;
+    height: 350px;
+    object-fit: contain;
+}
+
+.bolinhas {
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  cursor: pointer;
+  flex-direction: column;
+
+}
+
+
+
+
+.parcelamento {
+    width: 100%;
+    padding: 35px 5%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.titulo {
+    text-align: center;
+    margin-top: 10px; 
+}
+
+.filtro {
+    font-size: 22px;
+    font-weight: normal;
+    font-family: 'Bebas Neue';
+    margin-bottom: 5px; 
+}
+
+.filtro h2 {
+    margin-top: 5px;
+    margin-bottom: 0;
+
+}
+
+.p {
+    font-family: 'Montserrat';
+    font-weight: normal;
+    font-size: 20px;
+    margin-top: 0;
+}
+
+
+
+.texto {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+    padding: 0 15%;
+}
+
+
+
+
+.texto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    margin-top: 40px;
+    padding: 0 10%;
+}
+
+.filtros,
+.ordenar {
+    width: 200px;
+    height: 65px;
+
+    background-color: white;
+    border: none;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    font-family: 'Bebas Neue';
+    font-size: 24px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filtros img,
+.ordenar img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+
+
+
+.filtros:hover,
+.ordenar:hover {
+    background-color: #ffbd00;
+    transform: translateY(-3px);
+}
+
+
+
+.letras {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-family: 'Montserrat';
+    font-size: 15px;
+}
+
+.aplicado {
+    text-align: left;
+    text-decoration: underline;
+}
+
+.achado {
+    text-align: right;
+}
+
+
+
+.lista-hqs {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+    padding: 10px 20px 50px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* CARD DAS HQS */
+
+.card-hq {
+    width: 100%;
+    min-height: 190px;
+
+    padding: 15px;
+
+    background-color: white;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    transition: 0.3s ease;
+}
+
+.card-hq:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #00000020;
+}
+
+
+/* CAPAS */
+
+.capa-hq {
+    width: 125px;
+    min-width: 125px;
+    height: 165px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.capa-hq img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    transition: 0.3s ease;
+}
+
+.card-hq:hover .capa-hq img {
+    transform: scale(1.04);
+}
+
+
+
+
+.conteudo-hq {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.conteudo-hq h3 {
+    font-family: 'Montserrat';
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.conteudo-hq p {
+    max-width: 650px;
+
+    font-family: 'Montserrat';
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.preco-hq {
+    font-family: 'Montserrat';
+    font-size: 20px;
+    font-weight: 500;
+}
+
+
+
+.acoes-hq {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.acoes-hq img {
+    width: 25px;
+    height: 25px;
+
+    object-fit: contain;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.acoes-hq img:hover {
+    transform: scale(1.15);
+}
+
+.acoes-hq button {
+    padding: 10px 20px;
+
+    background-color: #ed0712;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-family: 'Bebas Neue';
+    font-size: 17px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.acoes-hq button:hover {
+    background-color: #b90000;
+    transform: scale(1.04);
+}
+
+
+/
+
+.banner-catalogo {
+    width: 100%;
+    overflow: hidden;
+}
+
+.banner-catalogo img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+@media (max-width: 700px) {
+
+    .texto {
+        gap: 15px;
+        padding: 0 5%;
+    }
+
+    .filtros,
+    .ordenar {
+        width: 160px;
+        font-size: 20px;
+    }
+
+    .letras {
+        font-size: 12px;
+    }
+
+    .card-hq {
+        gap: 12px;
+    }
+
+    .capa-hq {
+        width: 100px;
+        min-width: 100px;
+        height: 145px;
+    }
+
+    .conteudo-hq h3 {
+        font-size: 14px;
+    }
+
+    .conteudo-hq p {
+        font-size: 10px;
+    }
+
+    .preco-hq {
+        font-size: 17px;
+    }
+
+    .acoes-hq {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .acoes-hq button {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .texto {
+        gap: 10px;
+    }
+
+    .filtros,
+    .ordenar {
+        width: 50%;
+        height: 55px;
+        font-size: 17px;
+    }
+
+    .letras {
+        padding: 0 10px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .card-hq {
+        align-items: flex-start;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .capa-hq {
+        width: 85px;
+        min-width: 85px;
+        height: 125px;
+    }
+
+    .conteudo-hq {
+        gap: 8px;
+    }
+
+    .conteudo-hq h3 {
+        font-size: 12px;
+    }
+
+    .conteudo-hq p {
+        font-size: 9px;
+    }
+
+    .preco-hq {
+        font-size: 15px;
+    }
+
+    .acoes-hq img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .acoes-hq button {
+        font-size: 12px;
+        padding: 7px 10px;
+    }
+
+}
+
+
+
+.banner-catalogo {
+    width: 100%;
+    margin: 10px 0;
+
+    overflow: hidden;
+}
+
+.banner-catalogo img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+
+.paginacao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    margin: 25px 0;
+}
+
+.paginacao a {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: white;
+    color: black;
+
+    border-radius: 5px;
+    text-decoration: none;
+
+    font-family: 'Montserrat';
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+.paginacao a:hover {
+    background-color: #ffbd00;
+    transform: translateY(-2px);
+}
+
+.paginacao .pagina-ativa {
+    background-color: #ed0712;
+    color: white;
+}
+
+.paginacao span {
+    font-family: 'Montserrat';
+    font-size: 15px;
+}
+
+.paginacao img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+
+
+
+.banner-inferior {
+    width: 180px;
+    margin: 15px auto 30px;
+
+    overflow: hidden;
+}
+
+.banner-inferior img {
+    width: 100%;
+    display: block;
+    object-fit: contain;
+
+    transition: 0.3s ease;
+}
+
+.banner-inferior img:hover {
+    transform: scale(1.04);
+}
+
+
+ 
+
+@media (max-width: 480px) {
+
+    .paginacao {
+        gap: 5px;
+    }
+
+    .paginacao a {
+        width: 29px;
+        height: 29px;
+        font-size: 11px;
+    }
+
+    .paginacao img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .banner-inferior {
+        width: 150px;
+    }
+
+}
+
+
+/
+
+.pagina-carrinho {
+    width: 100%;
+    min-height: 600px;
+    padding: 30px 20px 60px;
+    background-color: #D9D9D9;
+}
+
+
+.cabecalho-carrinho {
+    max-width: 850px;
+    margin: 0 auto 25px;
+}
+
+.cabecalho-carrinho h1 {
+    font-family: 'Bebas Neue';
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #000;
+}
+
+.cabecalho-carrinho h1 span {
+    font-size: 20px;
+}
+
+
+/* LISTA */
+
+.lista-carrinho {
+    width: 100%;
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+
+
+.item-carrinho {
+    width: 100%;
+    min-height: 145px;
+
+    background-color: white;
+    border-radius: 15px;
+
+    padding: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    transition: 0.3s ease;
+}
+
+.item-carrinho:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #00000020;
+}
+
+
+
+.capa-carrinho {
+    width: 105px;
+    min-width: 105px;
+    height: 120px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.capa-carrinho img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: 0.3s ease;
+}
+
+.item-carrinho:hover .capa-carrinho img {
+    transform: scale(1.04);
+}
+
+
+
+.dados-carrinho {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dados-carrinho h3 {
+    font-family: 'Montserrat';
+    font-size: 14px;
+    font-weight: 500;
+    color: #111;
+}
+
+.dados-carrinho p {
+    font-family: 'Montserrat';
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+
+.botoes-carrinho {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.botoes-carrinho button {
+    width: 115px;
+    height: 30px;
+
+    border: none;
+    border-radius: 3px;
+
+    background-color: #FFBD00;
+    color: #000;
+
+    font-family: 'Bebas Neue';
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.botoes-carrinho button:hover {
+    background-color: #e5a900;
+    transform: scale(1.04);
+}
+
+
+
+.controle-carrinho {
+    width: 35px;
+    min-width: 35px;
+    height: 120px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.controle-carrinho button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.2s ease;
+}
+
+.controle-carrinho button:hover {
+    transform: scale(1.15);
+}
+
+.remover img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+.adicionar img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.quantidade {
+    font-family: 'Montserrat';
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    .pagina-carrinho {
+        padding: 25px 12px 40px;
+    }
+
+    .cabecalho-carrinho h1 {
+        font-size: 25px;
+    }
+
+    .lista-carrinho {
+        gap: 13px;
+    }
+
+    .item-carrinho {
+        min-height: 130px;
+        padding: 9px;
+        gap: 9px;
+    }
+
+    .capa-carrinho {
+        width: 75px;
+        min-width: 75px;
+        height: 105px;
+    }
+
+    .dados-carrinho {
+        gap: 7px;
+    }
+
+    .dados-carrinho h3 {
+        font-size: 11px;
+    }
+
+    .dados-carrinho p {
+        font-size: 13px;
+    }
+
+    .botoes-carrinho {
+        gap: 6px;
+        flex-wrap: wrap;
+    }
+
+    .botoes-carrinho button {
+        width: 75px;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    .controle-carrinho {
+        width: 25px;
+        min-width: 25px;
+        height: 105px;
+    }
+
+    .remover img,
+    .adicionar img {
+        width: 19px;
+        height: 19px;
+    }
+
+    .quantidade {
+        font-size: 12px;
+    }
+
+}
+
+
+/
+
+.pagina-trocas {
+    background-color: #F3F3F3;
+    padding-bottom: 50px;
+    width: 100%;
+}
+
+
+/* TÍTULO */
+
+.titulo-trocas {
+    text-align: center;
+    padding: 45px 20px 30px;
+}
+
+.titulo-trocas h1 {
+    font-family: 'Bebas Neue';
+    font-size: 42px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.titulo-trocas p {
+    font-family: 'Montserrat';
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+/* DESTAQUE */
+
+.destaque-trocas {
+    max-width: 1100px;
+    min-height: 260px;
+
+    margin: 0 auto 50px;
+    padding: 30px;
+
+    background-color: #111;
+    color: white;
+
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.texto-destaque {
+    flex: 1;
+}
+
+.texto-destaque h2 {
+    font-family: 'Bebas Neue';
+    font-size: 32px;
+    font-weight: 400;
+    max-width: 480px;
+}
+
+.texto-destaque p {
+    font-family: 'Montserrat';
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 450px;
+    margin: 15px 0 25px;
+}
+
+.imagem-destaque {
+    width: 40%;
+    height: 200px;
+}
+
+.imagem-destaque img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+
+
+.botao-anunciar {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 12px 25px;
+
+    background-color: #ed0712;
+    color: #000;
+
+    border-radius: 4px;
+    text-decoration: none;
+
+    font-family: 'Bebas Neue';
+    font-size: 18px;
+
+    transition: 0.3s ease;
+}
+
+.botao-anunciar:hover {
+    background-color: #FFD200;
+    color: rgb(0, 0, 0);
+    transform: translateY(-3px);
+}
+
+
+/* TÍTULO DA ÁREA */
+
+.area-trocas {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.titulo-area-trocas {
+    margin-bottom: 25px;
+}
+
+.titulo-area-trocas h2 {
+    font-family: 'Bebas Neue';
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.titulo-area-trocas p {
+    font-family: 'Montserrat';
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
+/* GRADE DE HQS */
+
+.grade-trocas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* CARD */
+
+.card-troca {
+    background-color: white;
+    border-radius: 12px;
+
+    padding: 15px;
+
+    display: flex;
+    gap: 15px;
+
+    min-height: 240px;
+
+    transition: 0.3s ease;
+}
+
+.card-troca:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px #00000020;
+}
+
+
+/* CAPA */
+
+.imagem-hq-troca {
+    width: 125px;
+    min-width: 125px;
+    height: 190px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagem-hq-troca img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    transition: 0.3s ease;
+}
+
+.card-troca:hover .imagem-hq-troca img {
+    transform: scale(1.04);
+}
+
+
+
+.dados-hq-troca {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.estado-hq {
+    background-color: #FFD200;
+
+    padding: 4px 8px;
+    border-radius: 3px;
+
+    font-family: 'Montserrat';
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.dados-hq-troca h3 {
+    font-family: 'Montserrat';
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.dados-hq-troca p {
+    font-family: 'Montserrat';
+    font-size: 11px;
+    line-height: 1.5;
+    color: #555;
+}
+
+
+/* COLECIONADOR */
+
+.colecionador {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    margin-top: auto;
+}
+
+.colecionador img {
+    width: 35px;
+    height: 35px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.colecionador div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.colecionador strong {
+    font-family: 'Montserrat';
+    font-size: 10px;
+}
+
+.colecionador span {
+    font-family: 'Montserrat';
+    font-size: 9px;
+    color: #777;
+}
+
+
+/* BOTÃO DE INTERESSE */
+
+.botao-interesse {
+    width: 100%;
+    padding: 9px;
+
+    background-color: #ed0712;
+    color: white;
+
+    border: none;
+    border-radius: 4px;
+
+    font-family: 'Bebas Neue';
+    font-size: 16px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.botao-interesse:hover {
+    background-color: #b90000;
+    transform: scale(1.02);
+}
+
+
+/* COMO FUNCIONA */
+
+.como-funciona {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 0 20px;
+}
+
+.como-funciona h2 {
+    text-align: center;
+
+    font-family: 'Bebas Neue';
+    font-size: 30px;
+    font-weight: 400;
+
+    margin-bottom: 30px;
+}
+
+.etapas-troca {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+}
+
+.etapa {
+    flex: 1;
+    text-align: center;
+
+    background-color: white;
+    padding: 25px 15px;
+
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+}
+
+.etapa:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px #00000015;
+}
+
+.etapa img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.etapa h3 {
+    font-family: 'Bebas Neue';
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.etapa p {
+    font-family: 'Montserrat';
+    font-size: 11px;
+    line-height: 1.6;
+    margin-top: 8px;
+}
+
+
+/* CHAMADA FINAL */
+
+.anunciar-troca {
+    max-width: 1100px;
+
+    margin: 0 auto;
+    padding: 40px 20px;
+
+    background-color: #111;
+    color: white;
+
+    text-align: center;
+    border-radius: 10px;
+}
+
+.anunciar-troca h2 {
+    font-family: 'Bebas Neue';
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.anunciar-troca p {
+    font-family: 'Montserrat';
+    font-size: 13px;
+    margin: 12px 0 20px;
+}
+
+
+
+
+@media (max-width: 800px) {
+
+    .destaque-trocas {
+        margin: 0 20px 40px;
+    }
+
+    .grade-trocas {
+        grid-template-columns: 1fr;
+    }
+
+    .imagem-destaque {
+        width: 40%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .titulo-trocas {
+        padding: 30px 15px 25px;
+    }
+
+    .titulo-trocas h1 {
+        font-size: 32px;
+    }
+
+    .titulo-trocas p {
+        font-size: 10px;
+    }
+
+    .destaque-trocas {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .texto-destaque h2 {
+        font-size: 26px;
+    }
+
+    .texto-destaque p {
+        font-size: 12px;
+    }
+
+    .imagem-destaque {
+        width: 100%;
+        height: 160px;
+    }
+
+    .titulo-area-trocas h2 {
+        font-size: 25px;
+    }
+
+    .card-troca {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .imagem-hq-troca {
+        width: 95px;
+        min-width: 95px;
+        height: 150px;
+    }
+
+    .dados-hq-troca h3 {
+        font-size: 12px;
+    }
+
+    .dados-hq-troca p {
+        font-size: 10px;
+    }
+
+    .etapas-troca {
+        flex-direction: column;
+    }
+
+    .anunciar-troca {
+        margin: 0 15px;
+    }
+
+}
+
+/
+
+.minhas-hqs {
+    background-color: #F3F3F3;
+    padding: 40px 8%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* TÍTULO */
+
+.titulo-colecao {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo-colecao h1 {
+    font-family: 'Bebas Neue';
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+.titulo-colecao p {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+
+/* RESUMO */
+
+.resumo-colecao {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 55px;
+}
+
+.resumo-card {
+    background-color: white;
+    border-radius: 12px;
+    flex: 1;
+    padding: 25px 15px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.resumo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #00000020;
+}
+
+.resumo-card h2 {
+    font-family: 'Bebas Neue';
+    font-size: 35px;
+    color: #ED0712;
+}
+
+.resumo-card p {
+    font-size: 13px;
+}
+
+
+/* SEÇÕES */
+
+.secao-colecao {
+    margin-bottom: 60px;
+}
+
+.cabecalho-secao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #FFD200;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+.cabecalho-secao h2 {
+    font-family: 'Bebas Neue';
+    font-size: 28px;
+}
+
+.cabecalho-secao a {
+    text-decoration: none;
+    color: #ED0712;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.cabecalho-secao a:hover {
+    color: #000000;
+}
+
+
+/* GRADE DE HQS */
+
+.grade-hqs {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.hq-colecao {
+    background-color: white;
+    width: calc(25% - 20px);
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.hq-colecao:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #00000025;
+}
+
+.imagem-hq {
+    width: 100%;
+    height: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.imagem-hq img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.hq-colecao:hover img {
+    transform: scale(1.04);
+}
+
+.hq-colecao h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.hq-colecao p {
+    font-size: 11px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+
+/* STATUS */
+
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.lida {
+    background-color: #FFD200;
+    color: black;
+}
+
+.leitura {
+    background-color: #ED0712;
+    color: white;
+}
+
+
+/* LISTA DE LEITURA */
+
+.lista-leitura {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.item-leitura {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: 0.3s ease;
+}
+
+.item-leitura:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.item-leitura img {
+    width: 75px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.item-leitura h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.item-leitura p {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+
+/* FAVORITAS */
+
+.grade-favoritas {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.favorita {
+    flex: 1;
+    min-width: 180px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.favorita:hover {
+    transform: translateY(-5px);
+}
+
+.favorita img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.favorita h3 {
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.favorita span {
+    color: #FFD200;
+    font-size: 20px;
+}
+
+
+/* RANKING */
+
+.ranking-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.ranking-item:hover {
+    transform: translateX(5px);
+}
+
+.ranking-item img {
+    width: 65px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.posicao {
+    font-family: 'Bebas Neue';
+    font-size: 30px;
+    color: #ED0712;
+}
+
+.ranking-item div {
+    flex: 1;
+}
+
+.ranking-item h3 {
+    font-size: 14px;
+}
+
+.ranking-item p {
+    font-size: 11px;
+    color: #777;
+    margin-top: 5px;
+}
+
+.estrelas {
+    color: #FFD200;
+    font-size: 18px;
+}
+
+
+/* HERÓIS */
+
+.grade-herois {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.heroi {
+    flex: 1;
+    min-width: 150px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.heroi:hover {
+    transform: translateY(-5px);
+}
+
+.heroi img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.heroi:hover img {
+    transform: scale(1.05);
+}
+
+.heroi h3 {
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .minhas-hqs {
+        padding: 35px 5%;
+    }
+
+    .hq-colecao {
+        width: calc(50% - 15px);
+    }
+
+    .imagem-hq {
+        height: 220px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .minhas-hqs {
+        padding: 25px 15px;
+    }
+
+    .titulo-colecao h1 {
+        font-size: 36px;
+    }
+
+    .titulo-colecao p {
+        font-size: 10px;
+    }
+
+    .resumo-colecao {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .resumo-card {
+        padding: 18px 10px;
+    }
+
+    .cabecalho-secao h2 {
+        font-size: 22px;
+    }
+
+    .hq-colecao {
+        width: calc(50% - 8px);
+        padding: 10px;
+    }
+
+    .imagem-hq {
+        height: 170px;
+    }
+
+    .hq-colecao h3 {
+        font-size: 12px;
+    }
+
+    .grade-favoritas {
+        gap: 12px;
+    }
+
+    .favorita {
+        min-width: 130px;
+    }
+
+    .favorita img {
+        height: 150px;
+    }
+
+    .ranking-item {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .ranking-item img {
+        width: 50px;
+        height: 70px;
+    }
+
+    .ranking-item h3 {
+        font-size: 12px;
+    }
+
+    .estrelas {
+        font-size: 13px;
+    }
+
+    .heroi {
+        min-width: calc(50% - 10px);
+    }
+
+    .heroi img {
+        height: 140px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .hq-colecao {
+        width: 100%;
+    }
+
+    .imagem-hq {
+        height: 230px;
+    }
+
+    .ranking-item {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* RODAPÉ */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 40px 7%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* LOGOS DO TOPO */
+.marcas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.marcas img {
+    width: 140px;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* INFORMAÇÕES */
+.informacoes {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #777;
+}
+
+.informacoes div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.informacoes h3 {
+    color: #FFD200;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.informacoes a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.informacoes a:hover {
+    color: #FFD200;
+}
+
+/* MARCAS MARVEL E DC */
+.logotipos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 0;
+}
+
+.logotipos img {
+    width: 130px;
+    height: 80px;
+    object-fit: contain;
+}
+
+/* REDES SOCIAIS */
+.redes-sociais {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+    padding-bottom: 25px;
+}
+
+.redes-sociais img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+/* COPYRIGHT */
+footer p {
+    color: #E10606;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+
+/
+
+@media (max-width: 700px) {
+
+    header {
+        height: 180px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    header div img {
+        width: 190px;
+    }
+
+    .icones {
+        gap: 25px;
+    }
+
+    .menu {
+        gap: 18px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .banner {
+        height: 180px;
+    }
+
+    .banner h1 {
+        font-size: 25px;
+    }
+
+    .banner h2 {
+        font-size: 20px;
+    }
+
+    .banner h3 {
+        font-size: 17px;
+    }
+
+    .barra-pesquisa {
+        width: 100%;
+    }
+
+    .linha-produtos {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .produto {
+        width: 40%;
+    }
+
+    .produto img {
+        max-width: 100%;
+    }
+
+    .beneficios div {
+        width: 100%;
+    }
+
+    .beneficios p {
+        font-size: 10px;
+    }
+
+    .hq-destaque img {
+        width: 190px;
+        height: 260px;
+    }
+
+    footer {
+        padding: 30px 20px;
+    }
+
+}
